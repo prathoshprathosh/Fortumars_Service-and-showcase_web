@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FortuMars - Transforming Business Through Innovation</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <span class="logo-text">FortuMars</span>
+                    <span class="logo-tagline">Innovation Hub</span>
+                </div>
+                <div class="nav-links" id="navLinks">
+                    <a href="#home" class="nav-link">Home</a>
+                    <a href="#services" class="nav-link">Services</a>
+                    <a href="#clients" class="nav-link">Clients</a>
+                    <a href="#about" class="nav-link">About</a>
+                    <a href="#contact" class="nav-link">Contact</a>
+                    <a href="#signin" class="nav-link btn-signin">Sign In</a>
+                </div>
+                <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-background">
+            <div class="hero-grid"></div>
+            <div class="hero-gradient"></div>
+        </div>
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="title-line">Your Business</span>
+                    <span class="title-line">Evolution</span>
+                    <span class="title-line highlight">Starts Here</span>
+                </h1>
+                <p class="hero-description">
+                    Comprehensive digital solutions powered by innovation, driven by excellence. 
+                    Transform your enterprise with our cutting-edge technology ecosystem.
+                </p>
+                <div class="hero-cta">
+                    <button class="btn btn-primary" onclick="scrollToSection('services')">Explore Services</button>
+                    <button class="btn btn-secondary" onclick="openBookingModal()">Book Consultation</button>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="500">0</span>
+                        <span class="stat-label">Clients Served</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="98">0</span>
+                        <span class="stat-label">Success Rate %</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="4.9">0</span>
+                        <span class="stat-label">Google Rating</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll to explore</span>
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">What We Offer</span>
+                <h2 class="section-title">Enterprise Solutions Suite</h2>
+                <p class="section-description">Comprehensive digital transformation services tailored for your business success</p>
+            </div>
+
+            <div class="services-grid">
+                <!-- HRM -->
+                <div class="service-card" data-service="hrm">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                            <circle cx="9" cy="7" r="4"></circle>
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">HRM</h3>
+                    <p class="service-subtitle">Human Resource Management</p>
+                    <button class="service-learn-more">Learn More</button>
+                </div>
+
+                <!-- LMS -->
+                <div class="service-card" data-service="lms">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path>
+                            <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">LMS</h3>
+                    <p class="service-subtitle">Learning Management System</p>
+                    <button class="service-learn-more">Learn More</button>
+                </div>
+
+                <!-- ERP -->
+                <div class="service-card" data-service="erp">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                            <line x1="3" y1="9" x2="21" y2="9"></line>
+                            <line x1="9" y1="21" x2="9" y2="9"></line>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">ERP</h3>
+                    <p class="service-subtitle">Enterprise Resource Planning</p>
+                    <button class="service-learn-more">Learn More</button>
+                </div>
+
+                <!-- CRM -->
+                <div class="service-card" data-service="crm">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">CRM</h3>
+                    <p class="service-subtitle">Customer Relationship Management</p>
+                    <button class="service-learn-more">Learn More</button>
+                </div>
+
+                <!-- HR IT Requirement -->
+                <div class="service-card" data-service="hr-it">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+                            <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">HR IT Requirement</h3>
+                    <p class="service-subtitle">Talent Acquisition & Staffing</p>
+                    <button class="service-learn-more">Learn More</button>
+                </div>
+
+                <!-- Digital Marketing -->
+                <div class="service-card" data-service="digital-marketing">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <line x1="2" y1="12" x2="22" y2="12"></line>
+                            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Digital Marketing</h3>
+                    <p class="service-subtitle">Growth & Online Presence</p>
+                    <button class="service-learn-more">Learn More</button>
+                </div>
+
+                <!-- Branding & Identity -->
+                <div class="service-card" data-service="branding">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                            <polyline points="2 17 12 22 22 17"></polyline>
+                            <polyline points="2 12 12 17 22 12"></polyline>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Branding & Identity</h3>
+                    <p class="service-subtitle">Brand Strategy & Design</p>
+                    <button class="service-learn-more">Learn More</button>
+                </div>
+
+                <!-- IT Training & Internship -->
+                <div class="service-card" data-service="training">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                            <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">IT Training & Internship</h3>
+                    <p class="service-subtitle">Skill Development Programs</p>
+                    <button class="service-learn-more">Learn More</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Clients Section -->
+    <section class="clients" id="clients">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Trusted By Leaders</span>
+                <h2 class="section-title">Our Clients & Ratings</h2>
+            </div>
+
+            <div class="clients-showcase">
+                <div class="client-stats">
+                    <div class="client-stat-card">
+                        <div class="stat-icon">★</div>
+                        <h3 class="stat-value">4.9/5.0</h3>
+                        <p class="stat-description">Google Rating</p>
+                        <div class="star-rating">
+                            <span class="star filled">★</span>
+                            <span class="star filled">★</span>
+                            <span class="star filled">★</span>
+                            <span class="star filled">★</span>
+                            <span class="star half">★</span>
+                        </div>
+                        <p class="reviews-count">Based on 487 reviews</p>
+                    </div>
+                    <div class="client-stat-card">
+                        <div class="stat-icon">👥</div>
+                        <h3 class="stat-value">500+</h3>
+                        <p class="stat-description">Satisfied Clients</p>
+                        <p class="reviews-count">Across 25 industries</p>
+                    </div>
+                    <div class="client-stat-card">
+                        <div class="stat-icon">🏆</div>
+                        <h3 class="stat-value">98%</h3>
+                        <p class="stat-description">Client Retention</p>
+                        <p class="reviews-count">Long-term partnerships</p>
+                    </div>
+                </div>
+
+                <div class="testimonials">
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">★★★★★</div>
+                        <p class="testimonial-text">"FortuMars transformed our HR operations completely. Their HRM solution increased our efficiency by 60% within the first quarter."</p>
+                        <div class="testimonial-author">
+                            <strong>Sarah Johnson</strong>
+                            <span>CEO, TechCorp Industries</span>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">★★★★★</div>
+                        <p class="testimonial-text">"The ERP implementation was seamless. FortuMars team's expertise and support made all the difference in our digital transformation journey."</p>
+                        <div class="testimonial-author">
+                            <strong>Michael Chen</strong>
+                            <span>Operations Director, Global Manufacturing Co.</span>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">★★★★★</div>
+                        <p class="testimonial-text">"Their digital marketing strategies doubled our online presence. ROI exceeded expectations by 180%. Highly recommend!"</p>
+                        <div class="testimonial-author">
+                            <strong>Priya Sharma</strong>
+                            <span>Marketing Head, Innovate Solutions</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <span class="section-tag">About FortuMars</span>
+                    <h2 class="section-title">Pioneering Digital Excellence</h2>
+                    <p class="about-description">
+                        At FortuMars, we don't just build software – we craft transformative digital experiences. 
+                        With a decade of innovation, we've helped over 500 businesses achieve their digital ambitions.
+                    </p>
+                    <div class="about-features">
+                        <div class="feature-item">
+                            <div class="feature-icon">✓</div>
+                            <div>
+                                <h4>Innovation First</h4>
+                                <p>Cutting-edge solutions using latest technologies</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">✓</div>
+                            <div>
+                                <h4>Client-Centric</h4>
+                                <p>Your success is our priority, always</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">✓</div>
+                            <div>
+                                <h4>Proven Track Record</h4>
+                                <p>98% client retention speaks for itself</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-visual">
+                    <div class="visual-card">
+                        <h3>10+</h3>
+                        <p>Years Experience</p>
+                    </div>
+                    <div class="visual-card">
+                        <h3>25+</h3>
+                        <p>Industries Served</p>
+                    </div>
+                    <div class="visual-card">
+                        <h3>1000+</h3>
+                        <p>Projects Delivered</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Get In Touch</span>
+                <h2 class="section-title">Ready to Transform Your Business?</h2>
+                <p class="section-description">Let's discuss how FortuMars can help you achieve your goals</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-form-wrapper">
+                    <button class="btn btn-primary btn-large" onclick="openBookingModal()">Book Consultation Now</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>FortuMars</h3>
+                    <p>Transforming businesses through innovative digital solutions</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <a href="#services">Services</a>
+                    <a href="#clients">Clients</a>
+                    <a href="#about">About</a>
+                    <a href="#contact">Contact</a>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact Us</h4>
+                    <p>Email: info@fortumars.com</p>
+                    <p>Phone: +1 (555) 123-4567</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 FortuMars. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Service Detail Modal -->
+    <div class="modal" id="serviceModal">
+        <div class="modal-overlay" onclick="closeModal()"></div>
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal()">&times;</button>
+            <div id="serviceDetails"></div>
+        </div>
+    </div>
+
+    <!-- Booking Modal -->
+    <div class="modal" id="bookingModal">
+        <div class="modal-overlay" onclick="closeBookingModal()"></div>
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeBookingModal()">&times;</button>
+            <div class="booking-form-container">
+                <h2>Book Your Consultation</h2>
+                <p class="form-subtitle">Fill in your details and we'll get back to you within 24 hours</p>
+                <form id="bookingForm" onsubmit="handleBookingSubmit(event)">
+                    <div class="form-group">
+                        <label for="fullName">Full Name *</label>
+                        <input type="text" id="fullName" name="fullName" required placeholder="John Doe">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" name="email" required placeholder="john@company.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number *</label>
+                        <input type="tel" id="phone" name="phone" required placeholder="+1 (555) 123-4567">
+                    </div>
+                    <div class="form-group">
+                        <label for="company">Company Name</label>
+                        <input type="text" id="company" name="company" placeholder="Your Company">
+                    </div>
+                    <div class="form-group">
+                        <label for="service">Service Interested In *</label>
+                        <select id="service" name="service" required>
+                            <option value="">Select a service</option>
+                            <option value="hrm">HRM - Human Resource Management</option>
+                            <option value="lms">LMS - Learning Management System</option>
+                            <option value="erp">ERP - Enterprise Resource Planning</option>
+                            <option value="crm">CRM - Customer Relationship Management</option>
+                            <option value="hr-it">HR IT Requirement</option>
+                            <option value="digital-marketing">Digital Marketing</option>
+                            <option value="branding">Branding & Identity</option>
+                            <option value="training">IT Training & Internship</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="4" placeholder="Tell us about your requirements..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">Submit Request</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sign In Modal -->
+    <div class="modal" id="signinModal">
+        <div class="modal-overlay" onclick="closeSignInModal()"></div>
+        <div class="modal-content modal-signin">
+            <button class="modal-close" onclick="closeSignInModal()">&times;</button>
+            <div class="signin-container">
+                <h2>Welcome Back</h2>
+                <p class="form-subtitle">Sign in to access your FortuMars account</p>
+                <form id="signinForm" onsubmit="handleSignIn(event)">
+                    <div class="form-group">
+                        <label for="signinEmail">Email Address</label>
+                        <input type="email" id="signinEmail" name="email" required placeholder="your@email.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="signinPassword">Password</label>
+                        <input type="password" id="signinPassword" name="password" required placeholder="Enter your password">
+                    </div>
+                    <div class="form-options">
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="remember">
+                            <span>Remember me</span>
+                        </label>
+                        <a href="#" class="forgot-password">Forgot password?</a>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">Sign In</button>
+                </form>
+                <div class="signin-footer">
+                    <p>Don't have an account? <a href="#" onclick="openSignUpModal()">Sign Up</a></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
